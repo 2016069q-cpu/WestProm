@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <title>WestProm — Отметка посещения</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header><h1>WestProm — Учёт посещаемости</h1></header>
+
+  <main class="container">
+    <h2>Отметить посещение</h2>
+
+    <form id="attendanceForm">
+      <label>Имя и фамилия:
+        <input type="text" name="fullname" required>
+      </label>
+
+      <label>Тип работы:</label>
+      <label><input type="radio" name="type" value="daily" required> Ежедневная оплата</label>
+      <label><input type="radio" name="type" value="deal"> Сделка</label>
+
+      <label>Бригада:
+        <select name="workers" id="workersSelect" required>
+          <option value="1">1 (работаю один)</option>
+          <option value="2">2 человека</option>
+          <option value="3">3 человека</option>
+          <option value="4">4 человека</option>
+          <option value="5">5 человек</option>
+          <option value="6">6 человек</option>
+          <option value="7">7 человек</option>
+          <option value="8">8 человек</option>
+          <option value="9">9 человек</option>
+          <option value="10">10 человек</option>
+          <option value="11">11 человек</option>
+          <option value="12">12 человек</option>
+          <option value="13">13 человек</option>
+          <option value="14">14 человек</option>
+          <option value="15">15 человек</option>
+          <option value="16">16 человек</option>
+          <option value="17">17 человек</option>
+          <option value="18">18 человек</option>
+          <option value="19">19 человек</option>
+          <option value="20">20 человек</option>
+        </select>
+      </label>
+
+      <button type="submit">Отправить</button>
+      <p id="status"></p>
+    </form>
+  </main>
+
+  <script src="worker.js"></script>
+</body>
+</html>
